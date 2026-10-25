@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Mail, MapPin, Send, Check, Copy, GraduationCap } from 'lucide-react';
+import { Mail, MapPin, Send, Check, Copy, GraduationCap, Phone } from 'lucide-react';
 
 export default function ContactSection({ profile, onToast }) {
   const [formData, setFormData] = useState({ name: '', email: '', subject: 'Project Collaboration', message: '' });
@@ -68,6 +68,14 @@ export default function ContactSection({ profile, onToast }) {
                   <div className="info-content">
                     <div className="info-label">Affiliation</div>
                     <div className="info-val">{profile.institution}</div>
+                  </div>
+                </div>
+
+                <div className="info-row">
+                  <div className="info-icon"><Phone size={18} /></div>
+                  <div className="info-content">
+                    <div className="info-label">Phone</div>
+                    <a className="info-val" href={`tel:${profile.phone.replaceAll(' ', '')}`}>{profile.phone}</a>
                   </div>
                 </div>
 

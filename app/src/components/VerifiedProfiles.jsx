@@ -44,7 +44,7 @@ export default function VerifiedProfiles() {
               </div>
 
               <p className="profile-bio-text">
-                <span className="cli-prompt">&gt;</span> Primary software engineering hub featuring Enterprise Agentic AI, MACRA Financial Analytics, FlutChat, and GameMania repositories.
+                <span className="cli-prompt">&gt;</span> Primary software engineering hub featuring Enterprise Knowledge Agent, Heavy Equipment Price Prediction, MACRA, and FlutChat repositories.
               </p>
 
               <div className="card-tags">
@@ -81,20 +81,20 @@ export default function VerifiedProfiles() {
                 </div>
                 <div>
                   <h3 className="user-handle">Abhay Rawat</h3>
-                  <p className="user-sub">Data Science Scholar</p>
+                  <p className="user-sub">Information Science & Data Science Student</p>
                 </div>
                 <span className="status-pill">VERIFIED</span>
               </div>
 
               <p className="profile-bio-text">
-                <span className="cli-prompt">&gt;</span> Bengaluru, India • Nitte Meenakshi Institute of Technology (B.E. ISE) & IIT Madras Data Science Scholar.
+                <span className="cli-prompt">&gt;</span> Bengaluru, India • Nitte Meenakshi Institute of Technology (B.E. ISE, CGPA 8.2) & IIT Madras Diploma in Data Science student.
               </p>
 
               <div className="card-tags">
                 <span className="card-tag">_AI_Engineering</span>
                 <span className="card-tag">_Backend_Systems</span>
                 <span className="card-tag">_IIT_Madras</span>
-                <span className="card-tag">_Amazon_ML</span>
+                <span className="card-tag">_Kaggle_Top_17%</span>
               </div>
             </div>
 
