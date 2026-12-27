@@ -23,12 +23,11 @@ export default function Navbar({ activeTheme, setTheme, onOpenCv }) {
   ];
 
   const navLinks = [
-    { name: 'Research', href: '#research' },
     { name: 'Knowledge Graph', href: '#graph' },
-    { name: 'Publications', href: '#publications' },
-    { name: 'Artifacts', href: '#projects' },
+    { name: 'Technical Work', href: '#publications' },
+    { name: 'Projects', href: '#projects' },
     { name: 'Profiles & GCP', href: '#profiles' },
-    { name: 'Career & Teaching', href: '#timeline' },
+    { name: 'Experience & Education', href: '#timeline' },
     { name: 'Contact', href: '#contact' }
   ];
 
@@ -56,6 +55,8 @@ export default function Navbar({ activeTheme, setTheme, onOpenCv }) {
               className="icon-btn" 
               onClick={() => setThemeDropdown(!themeDropdown)}
               title="Change Color Theme"
+              aria-label="Change color theme"
+              aria-expanded={themeDropdown}
             >
               <Palette size={18} />
             </button>
@@ -89,6 +90,8 @@ export default function Navbar({ activeTheme, setTheme, onOpenCv }) {
           <button 
             className="mobile-toggle"
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
+            aria-label={mobileMenuOpen ? 'Close navigation' : 'Open navigation'}
+            aria-expanded={mobileMenuOpen}
           >
             {mobileMenuOpen ? <X size={24} /> : <Menu size={24} />}
           </button>
@@ -298,6 +301,12 @@ export default function Navbar({ activeTheme, setTheme, onOpenCv }) {
         @media (max-width: 1120px) {
           .desktop-nav { display: none; }
           .mobile-toggle { display: block; }
+        }
+        @media (max-width: 560px) {
+          .navbar-header, .navbar-header.is-scrolled { padding-left: 1rem; padding-right: 1rem; }
+          .logo-sub, .nav-actions > .btn-primary span { display: none; }
+          .nav-actions { gap: 7px; }
+          .nav-actions > .btn-primary { padding: 9px; }
         }
       `}</style>
     </header>

@@ -157,13 +157,13 @@ export default function Publications({ publications, onCopyBibtex }) {
                       <FileText size={15} />
                       <span>Project Page</span>
                     </a>
-                    {pub.codeUrl && (
+                    {pub.codeUrl && pub.codeUrl !== pub.pdfUrl && (
                       <a href={pub.codeUrl} target="_blank" rel="noreferrer" className="pub-action-btn">
                         <Code size={15} />
                         <span>Code</span>
                       </a>
                     )}
-                    {pub.demoUrl && pub.demoUrl !== '#' && (
+                    {pub.demoUrl && pub.demoUrl !== '#' && pub.demoUrl !== pub.pdfUrl && pub.demoUrl !== pub.codeUrl && (
                       <a href={pub.demoUrl} target="_blank" rel="noreferrer" className="pub-action-btn">
                         <ExternalLink size={15} />
                         <span>Live Demo</span>

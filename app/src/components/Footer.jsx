@@ -20,7 +20,6 @@ export default function Footer({ profile }) {
           </div>
 
           <div className="footer-nav">
-            <a href="#research" className="footer-link">Research</a>
             <a href="#graph" className="footer-link">Knowledge Graph</a>
             <a href="#publications" className="footer-link">Publications</a>
             <a href="#projects" className="footer-link">Artifacts</a>

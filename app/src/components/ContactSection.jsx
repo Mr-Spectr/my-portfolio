@@ -250,8 +250,11 @@ export default function ContactSection({ profile, onToast }) {
         .email-copy-row {
           display: flex;
           align-items: center;
+          min-width: 0;
           gap: 8px;
         }
+        .info-content { min-width: 0; }
+        .email-copy-row .info-val { overflow-wrap: anywhere; }
         .email-copy-btn {
           background: none;
           border: none;

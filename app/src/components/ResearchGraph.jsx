@@ -300,6 +300,11 @@ export default function ResearchGraph({ graphData, researchDomains }) {
           font-size: 0.82rem;
           color: var(--text-dim);
         }
+        @media (max-width: 560px) {
+          .graph-box-header { flex-direction: column; align-items: flex-start; gap: 8px; }
+          .graph-title-row, .graph-title-text { min-width: 0; overflow-wrap: anywhere; }
+          .research-domains-grid { grid-template-columns: minmax(0, 1fr); }
+        }
         .canvas-wrapper {
           position: relative;
           width: 100%;

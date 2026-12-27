@@ -44,7 +44,7 @@ export default function VerifiedProfiles() {
               </div>
 
               <p className="profile-bio-text">
-                <span className="cli-prompt">&gt;</span> Primary software engineering hub featuring Enterprise Knowledge Agent, Heavy Equipment Price Prediction, MACRA, and FlutChat repositories.
+                <span className="cli-prompt">&gt;</span> Explore the Moodle AI Academic Assistant, Multi-Source Data Intelligence &amp; Search Pipeline, Heavy Equipment Price Prediction, MACRA, and FlutChat.
               </p>
 
               <div className="card-tags">

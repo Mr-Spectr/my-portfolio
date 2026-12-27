@@ -9,7 +9,7 @@ export default function AcademicTimeline({ timeline, teaching }) {
       <div className="timeline-container">
         <div className="section-header">
           <span className="tag">Academic Journey</span>
-          <h2>Education, Credentials & Project Experience</h2>
+          <h2>Experience, Education & Credentials</h2>
           <p>A concise view of formal study, applied engineering work, and certification pathways.</p>
         </div>
 
@@ -20,7 +20,7 @@ export default function AcademicTimeline({ timeline, teaching }) {
             onClick={() => setActiveTab('career')}
           >
             <Briefcase size={16} />
-            <span>Education & Project Roles</span>
+            <span>Experience & Education</span>
           </button>
           <button
             className={`timeline-tab-btn ${activeTab === 'teaching' ? 'active' : ''}`}
@@ -104,6 +104,7 @@ export default function AcademicTimeline({ timeline, teaching }) {
         }
         .timeline-tabs {
           display: flex;
+          flex-wrap: wrap;
           justify-content: center;
           gap: 1rem;
           margin-bottom: 3.5rem;

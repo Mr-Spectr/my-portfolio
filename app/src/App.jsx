@@ -9,15 +9,14 @@ import BentoProjects from './components/BentoProjects';
 import VerifiedProfiles from './components/VerifiedProfiles';
 import AcademicTimeline from './components/AcademicTimeline';
 import AwardsGrants from './components/AwardsGrants';
-import CvModal from './components/CvModal';
 import ContactSection from './components/ContactSection';
 import Footer from './components/Footer';
 import { CheckCircle } from 'lucide-react';
 
 export default function App() {
   const [theme, setTheme] = useState('hacker');
-  const [isCvOpen, setIsCvOpen] = useState(false);
   const [toasts, setToasts] = useState([]);
+  const openResume = () => window.open(`${import.meta.env.BASE_URL}abhay-rawat-resume.pdf`, '_blank', 'noopener,noreferrer');
 
   useEffect(() => {
     document.documentElement.setAttribute('data-theme', theme);
@@ -36,39 +35,39 @@ export default function App() {
       <Navbar 
         activeTheme={theme} 
         setTheme={setTheme} 
-        onOpenCv={() => setIsCvOpen(true)} 
+        onOpenCv={openResume}
       />
 
       <main>
         <Hero 
           profile={PORTFOLIO_DATA.profile} 
-          onOpenCv={() => setIsCvOpen(true)} 
+          onOpenCv={openResume}
         />
 
-        <ImpactMetrics 
-          metrics={PORTFOLIO_DATA.metrics} 
+        <AcademicTimeline
+          timeline={PORTFOLIO_DATA.timeline}
+          teaching={PORTFOLIO_DATA.teaching}
         />
 
-        <ResearchGraph 
-          graphData={PORTFOLIO_DATA.graphData} 
-          researchDomains={PORTFOLIO_DATA.researchDomains} 
+        <BentoProjects
+          projects={PORTFOLIO_DATA.projects}
         />
 
-        <Publications 
-          publications={PORTFOLIO_DATA.publications} 
-          onCopyBibtex={addToast} 
+        <ImpactMetrics
+          metrics={PORTFOLIO_DATA.metrics}
         />
 
-        <BentoProjects 
-          projects={PORTFOLIO_DATA.projects} 
+        <ResearchGraph
+          graphData={PORTFOLIO_DATA.graphData}
+          researchDomains={PORTFOLIO_DATA.researchDomains}
+        />
+
+        <Publications
+          publications={PORTFOLIO_DATA.publications}
+          onCopyBibtex={addToast}
         />
 
         <VerifiedProfiles />
-
-        <AcademicTimeline 
-          timeline={PORTFOLIO_DATA.timeline} 
-          teaching={PORTFOLIO_DATA.teaching} 
-        />
 
         <AwardsGrants 
           awards={PORTFOLIO_DATA.awards} 
@@ -82,15 +81,6 @@ export default function App() {
 
       <Footer 
         profile={PORTFOLIO_DATA.profile} 
-      />
-
-      <CvModal 
-        isOpen={isCvOpen} 
-        onClose={() => setIsCvOpen(false)} 
-        profile={PORTFOLIO_DATA.profile}
-        timeline={PORTFOLIO_DATA.timeline}
-        awards={PORTFOLIO_DATA.awards}
-        publications={PORTFOLIO_DATA.publications}
       />
 
       {/* Toast Notifications */}

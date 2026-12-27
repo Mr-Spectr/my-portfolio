@@ -1,5 +1,4 @@
 import React from 'react';
-import { Star, GitFork } from 'lucide-react';
 
 export default function BentoProjects({ projects }) {
   return (
@@ -8,7 +7,7 @@ export default function BentoProjects({ projects }) {
         <div className="section-header">
           <span className="tag">Software & Benchmarks</span>
           <h2>Open-Source Software Projects</h2>
-          <p>Hands-on projects by Abhay Rawat across agentic AI, financial analytics, and mobile applications.</p>
+          <p>Hands-on projects across AI, data engineering, machine learning, and mobile applications.</p>
         </div>
 
         <div className="bento-grid">
@@ -30,18 +29,6 @@ export default function BentoProjects({ projects }) {
               </div>
 
               <div className="bento-body">
-                <div className="bento-top-meta">
-                  <div className="bento-stars">
-                    <span className="cli-prompt">&gt;</span>
-                    <Star size={14} className="star-icon" />
-                    <span>{proj.stars} STARS</span>
-                  </div>
-                  <div className="bento-forks">
-                    <GitFork size={14} />
-                    <span>{proj.forks} FORKS</span>
-                  </div>
-                </div>
-
                 <h3 className="bento-title" style={{ fontFamily: 'var(--font-mono)' }}>{proj.title}</h3>
                 <p className="bento-tagline" style={{ fontFamily: 'var(--font-mono)' }}>{proj.tagline}</p>
 
@@ -67,7 +54,7 @@ export default function BentoProjects({ projects }) {
                   <a href={proj.githubUrl} target="_blank" rel="noreferrer" className="bento-btn">
                     <span>[GITHUB_REPO]</span>
                   </a>
-                  {proj.demoUrl && proj.demoUrl !== '#' && (
+                  {proj.demoUrl && proj.demoUrl !== '#' && proj.demoUrl !== proj.githubUrl && (
                     <a href={proj.demoUrl} target="_blank" rel="noreferrer" className="bento-btn primary">
                       <span>[VIEW_PROJECT]</span>
                     </a>

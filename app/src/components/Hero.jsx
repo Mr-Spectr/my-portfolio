@@ -29,14 +29,14 @@ export default function Hero({ profile, onOpenCv }) {
             <div className="terminal-header">
               <div className="terminal-title">// SYSTEM_QUERY [USER_PROFILE]</div>
               <div className="terminal-buttons">
-                <span class="t-btn t-red"></span>
-                <span class="t-btn t-yellow"></span>
-                <span class="t-btn t-green"></span>
+                <span className="t-btn t-red"></span>
+                <span className="t-btn t-yellow"></span>
+                <span className="t-btn t-green"></span>
               </div>
             </div>
             
             <div className="hacker-body">
-              <pre className="ascii-hero" aria-label="Abhay Rawat">
+              <pre className="ascii-hero" aria-hidden="true">
 {`   ___   __   __                
   / _ | / /  / /  ___ _ __ __
  / __ |/ _ \\/ _ \\/ _ \`/ // /
@@ -44,7 +44,7 @@ export default function Hero({ profile, onOpenCv }) {
                      /___/  `}
               </pre>
               
-              <h1 className="hero-name" style={{ display: 'none' }}>
+              <h1 className="visually-hidden">
                 Hello, I'm <span className="gradient-text">{profile.name}</span>
               </h1>
               
@@ -61,6 +61,10 @@ export default function Hero({ profile, onOpenCv }) {
                 <span className="cli-prompt">&gt;</span> {profile.tagline}
               </p>
 
+              <p className="hacker-line">
+                <span className="cli-prompt">&gt;</span> EXPERIENCE: Rivyn · AI/ML &amp; Python Backend Intern
+              </p>
+
               {/* Quick details */}
               <div className="hero-meta-row hacker-line">
                 <div className="meta-item">
@@ -75,6 +79,9 @@ export default function Hero({ profile, onOpenCv }) {
 
               {/* CTA Buttons */}
               <div className="hero-cta-group hacker-line" style={{marginTop: '2rem'}}>
+                <a href="#timeline" className="hacker-cta-btn btn-secondary">
+                  <span>[VIEW_EXPERIENCE]</span>
+                </a>
                 <a href="#projects" className="hacker-cta-btn btn-primary">
                   <span>[EXPLORE_PROJECTS]</span>
                 </a>
